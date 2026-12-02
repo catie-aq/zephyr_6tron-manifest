@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Use DIO2 to drive the RF switch (`dio2-tx-enable`) and enable the internal LDO regulator (`regulator-ldo`) in `Zest_Radio_LoRa868` shield.
+
 ## [4.5.0+202611] - 20261112
 
 ### Added
