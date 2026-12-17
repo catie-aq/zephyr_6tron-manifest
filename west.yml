@@ -48,6 +48,10 @@ manifest:
       repo-path: zephyr_zest-core-stm32l562ve
       revision: 6decaaf1887790d43f3c5bbd85224e122ce01d1a
       path: 6tron/boards/zest_core_stm32l562ve
+    - name: zest_core_stm32u585vi
+      repo-path: zephyr_zest-core-stm32u585vi
+      revision: b59ca8a996d10eccf0d2b1162884d27e9fa05db9
+      path: 6tron/boards/zest_core_stm32u585vi
 
     # ================= Integrated Devices =================
     - name: z_iaq
