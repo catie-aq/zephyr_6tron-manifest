@@ -18,7 +18,7 @@ manifest:
     # ================== Zest_Core Boards ==================
     - name: zest_core_fmlr-72
       repo-path: zephyr_zest-core-fmlr-72
-      revision: 9190a77bf81443fa8b2736e3cba255936a5856ea
+      revision: d07a9ac1e7fde556ba06156a0974a1c5dd7f369a
       path: 6tron/boards/zest_core_fmlr-72
     - name: zest_core_mtxdot
       repo-path: zephyr_zest-core-mtxdot
